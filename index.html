@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Resume Trainer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>AI Resume Trainer</h1>
+
+  <!-- Resume Section -->
+  <div id="resume">
+    <h2>Resume Builder</h2>
+
+    <input id="name" placeholder="Enter Name"><br><br>
+    <input id="skills" placeholder="Enter Skills"><br><br>
+
+    <button onclick="generateResume()">Generate Resume</button>
+
+    <div id="output"></div>
+  </div>
+
+  <hr>
+
+  <!-- Interview Section -->
+  <div id="interview">
+    <h2>Interview Practice</h2>
+
+    <p id="question"></p>
+
+    <textarea id="answer" placeholder="Your answer"></textarea><br>
+
+    <button onclick="nextQuestion()">Next</button>
+  </div>
+
+  <hr>
+
+  <!-- Result -->
+  <div id="result">
+    <h2>Feedback</h2>
+    <div id="feedback"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
